@@ -1,2 +1,1 @@
-# AI-ML-182-Days
-My 182-day journey to becoming job-ready in AI, Machine Learning and Data Science through daily Python, SQL, DSA, coding challenges and real-world projects.
+My journey towards becoming a job-ready AI/ML Engineer through consistent practice in Python, SQL, DSA, Data Science, Machine Learning, Deep Learning, Generative AI and real-world projects.
