@@ -1,1 +1,1 @@
-My journey towards becoming a job-ready AI/ML Engineer through consistent practice in Python, SQL, DSA, Data Science, Machine Learning, Deep Learning, Generative AI and real-world projects.
+My 182-day AI/ML Engineering journey covering Python, DSA, NumPy, Pandas, data visualization, Machine Learning, Deep Learning, NLP, Generative AI, AI Agents, REST APIs, coding challenges, and real-world AI projects.
