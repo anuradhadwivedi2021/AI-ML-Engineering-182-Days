@@ -4,7 +4,45 @@
 # Date: 18 December 2026
 # Topic: Arithmetic and Comparison Operators
 # ==========================================
+"""Q1. Arithmetic operators
 
+Accept two numbers and perform all seven arithmetic operations.
+
+[ ] Q2. Assignment operators
+
+Set salary to 25000. Increase it by 5000 and deduct 2000 using assignment operators.
+
+[ ] Q3. Comparison operators
+
+Compare two numbers using all six comparison operators.
+
+[ ] Q4. Even or odd
+
+Use the modulus operator to check whether a number is even.
+
+[ ] Q5. Logical AND
+
+Check whether age is at least 18 and citizenship status is True.
+
+[ ] Q6. Logical OR
+
+Check whether a student scored at least 60 in Python or SQL.
+
+[ ] Q7. Logical NOT
+
+Reverse a Boolean login status.
+
+[ ] Q8. Membership operators
+
+Check whether Python is present in a list of skills.
+
+[ ] Q9. Identity operators
+
+Check whether a variable is None using is.
+
+[ ] Q10. Bitwise operators
+
+Perform bitwise AND, OR, XOR, left shift and right shift on 10 and 5."""
 
 # Q1. Simple Calculator
 
